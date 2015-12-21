@@ -11,3 +11,6 @@ Join the community and come discuss about Spout: [![Gitter](https://badges.gitte
 The [README file](https://github.com/box/spout/blob/master/README.md) contains extensive documentation on how to use Spout. It documents all the available APIs and will get you started really quickly.
 
 This wiki focuses on common and more advanced usages of Spout.
+
+* [Add data to an existing spreadsheet](https://github.com/box/spout/wiki/Add-data-to-an-existing-spreadsheet)
+* [Edit an existing spreadsheet](https://github.com/box/spout/wiki/Edit-an-existing-spreadsheet)
