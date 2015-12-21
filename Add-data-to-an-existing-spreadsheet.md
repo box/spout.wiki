@@ -43,10 +43,11 @@ $reader->close();
 $writer->close();
 ```
 
-That's it! The new file now contains the updated data and is ready to be used.
-If you rely on the file name, or want to keep only one file, simple remove the old file and rename the new one:
+Optionally, if you rely on the file name or want to keep only one file, simple remove the old file and rename the new one:
 
 ```php
 unlink($existingFilePath);
 rename($newFilePath, $existingFilePath);
 ```
+
+That's it! The created file now contains the updated data and is ready to be used.
