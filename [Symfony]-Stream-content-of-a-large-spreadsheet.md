@@ -93,8 +93,7 @@ class MyStreamController extends Controller
             $reader->close();
         });
 
-        // We don't return a `Response` object anymore.
-        return $response->send();
+        return $response;
     }
 }
 ```
