@@ -39,7 +39,10 @@ class MyRegularController extends Controller
 
         // The response is sent to the browser
         // once the entire file has been read.
-        return new Response($content);
+        $response = new Response($content);
+        $response->headers->set('Content-Type', 'text/html');
+
+        return $response;
     }
 }
 ```
@@ -61,6 +64,7 @@ class MyStreamController extends Controller
 
         // We'll now return a StreamedResponse.
         $response = new StreamedResponse();
+        $response->headers->set('Content-Type', 'text/html');
 
         // Instead of a string, the streamed response will execute
         // a callback function to retrieve data chunks.
@@ -92,7 +96,7 @@ class MyStreamController extends Controller
 
             $reader->close();
         });
-
+        
         return $response;
     }
 }
