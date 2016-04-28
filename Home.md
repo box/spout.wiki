@@ -14,4 +14,5 @@ This wiki focuses on common and more advanced usages of Spout.
 
 * [Add data to an existing spreadsheet](https://github.com/box/spout/wiki/Add-data-to-an-existing-spreadsheet)
 * [Edit an existing spreadsheet](https://github.com/box/spout/wiki/Edit-an-existing-spreadsheet)
+* [Read data from a specific sheet only](https://github.com/box/spout/wiki/Read-data-from-a-specific-sheet-only)
 * [[Symfony] Stream content of a large spreadsheet](https://github.com/box/spout/wiki/%5BSymfony%5D-Stream-content-of-a-large-spreadsheet)
