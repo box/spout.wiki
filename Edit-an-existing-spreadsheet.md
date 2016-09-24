@@ -30,6 +30,7 @@ $newFilePath = '/path/to/my-new-music.ods';
 // we need a reader to read the existing file...
 $reader = ReaderFactory::create(Type::ODS);
 $reader->open($existingFilePath);
+$reader->setShouldFormatDates(true); // this is to be able to copy dates
 
 // ... and a writer to create the new file
 $writer = WriterFactory::create(Type::ODS);
